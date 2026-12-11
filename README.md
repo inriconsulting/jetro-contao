@@ -66,7 +66,7 @@ docker run --rm -v "$PWD":/app jetro-contao-test sh -c \
 Integrationstest gegen ein echtes Contao mit MySQL: `CONTAO='6.0.*' DATABASE_URL=mysql://… tests/Integration/run.sh`
 installiert das Paket, startet einen Webserver und prüft nacheinander den Vertrag über HTTP (`smoke.php`), die vier
 Darstellungen auf einer echten Seite (`frontend.php`) und das Backend „Jetro“ samt Token (`backend.php`). Die CI führt
-ihn für Contao 5.3, 5.6, 5.7 und 6.0 aus. Die Vertrags-Fixtures unter `tests/Fixtures/jetro/` stammen unverändert aus Jetro.
+ihn für Contao 5.3, 5.7 und 6.0 aus. Die Vertrags-Fixtures unter `tests/Fixtures/jetro/` stammen unverändert aus Jetro.
 
 Der Vertrag zwischen Jetro und diesem Paket steht in der Jetro-Spezifikation `website-contao.md`
 (Abschnitt „Vertrag Jetro → Paket (api 1)“). Abweichungen nur über eine Änderung dort.
